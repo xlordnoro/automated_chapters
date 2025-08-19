@@ -1,0 +1,3 @@
+@echo off
+makechapters haite_kudasai_takamine_san
+pause
